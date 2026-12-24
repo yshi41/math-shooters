@@ -104,3 +104,12 @@ scenes and characters (copied at build time by named anchors, as `times-table-wo
 per world on the map; the character store (`owned`, `char`, `look` save fields with the sibling merge rules);
 world-flavoured bullets and treats; read-aloud problems; music; the web manifest and icons for home-screen
 install; `probe.js` screenshots; and a design note.
+
+## Versions
+
+Yan, 12/24/2026: the same version rules as YChat in every app he makes. A minor update (a fix, an improvement to
+something the game already does) adds to the number after the point (1.0 to 1.1); a major feature raises the number
+before it (1.4 to 2.0). The number is `VERSION` in build.js; it goes into version.json and under "Who's playing?" on the first screen. Bump it with every change to the game and add a line here; commits that
+change only the README, tests or tools have no number of their own.
+
+- 1.0 (12/24/2026): version numbers start, with the game as it stood.

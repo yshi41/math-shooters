@@ -1,6 +1,6 @@
 (()=>{
 'use strict';
-const BUILD='2026-11-10.1';
+const BUILD='2026-12-24.1';
 const $=s=>document.querySelector(s);
 const rand=(a,b)=>a+Math.random()*(b-a);
 const ri=n=>Math.floor(Math.random()*n);
